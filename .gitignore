@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data/
+replica-data/
+*.sqlite3*
+.env
+.env.*
+*.pem
+*.key
+~$*.xlsx
