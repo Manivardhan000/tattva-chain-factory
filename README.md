@@ -59,3 +59,7 @@ The current edition supports a single factory, with raw materials measured in gr
 ## Technology
 
 Python · FastAPI · SQLite · HTML · CSS · JavaScript · SHA-256 hashing · Ed25519 digital signatures · openpyxl · ReportLab
+
+**Live demo:** [Open Tattva Chain Factory Edition](https://tattva-chain-factory.onrender.com/)
+
+Explore the product traceability dashboard, or [open the factory workspace](https://tattva-chain-factory.onrender.com/factory) and sign in with your staff access key to manage batches, shipments, and recalls.
